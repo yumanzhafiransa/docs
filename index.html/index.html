@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Love Letter for You ❤️</title>
+  <style>
+    body {
+      font-family: 'Courier New', monospace;
+      background: #AFE1AF;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .envelope {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      padding: 20px 30px;
+      max-width: 400px;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+    .envelope:hover {
+      transform: scale(1.05);
+    }
+    #message {
+      display: none;
+      margin-top: 15px;
+      font-size: 1.1em;
+      color: #333;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 8px;
+      background-color: #B7D9B1;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background-color: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    }
+  </style>
+</head>
+<body>
+  <div class="envelope" onclick="openLetter()">
+    <h2>💌 Click To Open It 💌</h2>
+    <div id="message">
+      <p>Hai Aoran!,</p>
+      <p>How was your day? Apakah menyenangkan? Ah tapi pasti lu capek yaa dari kemarin bersosialisasi dengan banyak orang, hari ini pun kegiatan sampe larut. nothing special sih cuman lagu kali ini supaya lu bersemangat sedikit (?) wkwkwk full of love dari gua</p>
+      <p>🎶 For Today:  
+     <a href="https://open.spotify.com/track/3S0OXQeoh0w6AY8WQVckRW" target="_blank">
+       Click Here ✨
+     </a>
+      </p>
+      <p>— ur angel</p>
+    </div>
+    <button id="reset" style="display:none;" onclick="resetLetter(event)">Tutup lagi</button>
+  </div>
+
+  <script>
+    function openLetter() {
+      document.getElementById("message").style.display = "block";
+      document.querySelector("h2").style.display = "none";
+      document.getElementById("reset").style.display = "inline-block";
+    }
+    function resetLetter(e) {
+      e.stopPropagation();
+      document.getElementById("message").style.display = "none";
+      document.querySelector("h2").style.display = "block";
+      document.getElementById("reset").style.display = "none";
+    }
+  </script>
+</body>
+</html>
